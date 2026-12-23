@@ -1,0 +1,1 @@
+print("god of thunder")
